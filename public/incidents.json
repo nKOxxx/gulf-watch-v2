@@ -1,13 +1,1238 @@
 {
-  "generated_at": "2026-12-20T14:11:22.742515+00:00",
-  "total_incidents": 105,
+  "generated_at": "2026-12-20T19:52:06.635081+00:00",
+  "total_incidents": 119,
   "incidents": [
     {
+      "id": "https://en.mehrnews.com/news/250255/Iran-Azerbaijan-presidents-stress-strengthened-relations",
+      "title": "Iran, Azerbaijan presidents stress strengthened relations",
+      "source": "Mehr News EN",
+      "source_url": "https://en.mehrnews.com/news/250255/Iran-Azerbaijan-presidents-stress-strengthened-relations",
+      "published": "2026-12-20T19:44:42+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "974f6361aeef3bad24daac3908f8304a",
+      "title": "#Kuwait's Ministry of Interior, represented by the criminal security sector, arrested four individuals involved in three separate cases relating to the possession of drugs and psychotropic substances for smuggling and personal use  #KUNA",
+      "source": "KUNA Kuwait (RSS.app)",
+      "source_url": "https://x.com/kuna_en/status/2134734569177788922",
+      "published": "2026-12-20T19:35:00+00:00",
+      "type": "raid",
+      "status": "confirmed",
+      "location": {
+        "country": "Kuwait",
+        "city": null,
+        "lat": 29.3117,
+        "lng": 47.4818,
+        "geo_source": "country_center:kuwait",
+        "geo_approximate": true
+      },
+      "credibility": 95,
+      "is_government": true,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797795031",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "published": "2026-12-20T19:32:57+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "geo_source": "city_lookup:beirut",
+        "geo_approximate": false
+      },
+      "credibility": 90,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.trtworld.com/article/adc77e0236cc",
+      "title": "Poland reopens Damascus embassy after 14 years, backs Syria's territorial integrity",
+      "source": "TRT World",
+      "source_url": "https://www.trtworld.com/article/adc77e0236cc",
+      "published": "2026-12-20T19:26:28+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Syria",
+        "city": null,
+        "lat": 33.5138,
+        "lng": 36.2765,
+        "geo_source": "city_lookup:damascus",
+        "geo_approximate": false
+      },
+      "credibility": 70,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.irna.ir/news/86355538/Iran-China-discuss-expanding-cooperation-in-AI-advanced-technologies",
+      "title": "Iran, China discuss expanding cooperation in AI, advanced technologies",
+      "source": "IRNA (Iran)",
+      "source_url": "https://en.irna.ir/news/86355538/Iran-China-discuss-expanding-cooperation-in-AI-advanced-technologies",
+      "published": "2026-12-20T19:20:34+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 60,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://sana.sy/?p=2670661",
+      "title": "\u0628\u0627\u0643\u0633\u062a\u0627\u0646 \u062a\u062f\u064a\u0646 \u0647\u062c\u0648\u0645\u0627\u064b \u0641\u064a \u0625\u064a\u0631\u0627\u0646 \u0623\u0633\u0641\u0631 \u0639\u0646 \u0645\u0642\u062a\u0644 \u0623\u0631\u0628\u0639\u0629 \u0645\u0646 \u0645\u0648\u0627\u0637\u0646\u064a\u0647\u0627",
+      "source": "SANA (Syria)",
+      "source_url": "https://sana.sy/international/2670661/",
+      "published": "2026-12-20T19:08:30+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 55,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.irna.ir/news/86355533/Iran-Azerbaijan-presidents-stress-stronger-ties-vigilance-against",
+      "title": "Iran, Azerbaijan presidents stress stronger ties, vigilance against divisive moves",
+      "source": "IRNA (Iran)",
+      "source_url": "https://en.irna.ir/news/86355533/Iran-Azerbaijan-presidents-stress-stronger-ties-vigilance-against",
+      "published": "2026-12-20T19:00:43+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 60,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.mehrnews.com/news/250252/Iran-can-target-US-interests-beyond-West-Asia",
+      "title": "Iran can target US interests beyond region: General Akraminia",
+      "source": "Mehr News EN",
+      "source_url": "https://en.mehrnews.com/news/250252/Iran-can-target-US-interests-beyond-West-Asia",
+      "published": "2026-12-20T18:55:32+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "1-1912497",
+      "title": "\u0628\u0639\u062f \u0623\u062d\u062f\u0627\u062b \u0628\u064a\u0631\u0648\u062a.. \u0633\u0644\u0627\u0645 \u064a\u062d\u0630\u0631 \u0645\u0646 \u0627\u0644\u0641\u062a\u0646\u0629 \u0648\u064a\u0631\u062f \u0639\u0644\u0649 \u062d\u0632\u0628 \u0627\u0644\u0644\u0647",
+      "source": "Sky News Arabia",
+      "source_url": "https://www.skynewsarabia.com/middle-east/1912497-%D8%A3%D8%AD%D8%AF%D8%A7%D8%AB-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%B3%D9%84%D8%A7%D9%85-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D9%81%D8%AA%D9%86%D8%A9-%D9%88%D9%8A%D8%B1%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
+      "published": "2026-12-20T18:55:08+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "d62a5e8a9e811bc1ff6b76a8434e1c9a",
+      "title": "\u00ab\u0642\u0648\u0629 \u0627\u0644\u0625\u0637\u0641\u0627\u0621 \u0627\u0644\u0639\u0627\u0645\u00bb \u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0627\u0644\u0643\u0627\u0645\u0644\u0629 \u0641\u064a \u00ab\u0627\u0633\u062a\u0627\u062f \u062c\u0627\u0628\u0631\u00bb \u0644\u062a\u0623\u0645\u064a\u0646 \u0628\u0637\u0648\u0644\u0629 \u0643\u0623\u0633 \u0627\u0644\u0633\u0648\u0628\u0631 \u0627\u0644\u0633\u0639\u0648\u062f\u064a \u0623\u0639\u0644\u0646\u062a \u0642\u0648\u0629 \u0627\u0644\u0625\u0637\u0641\u0627\u0621 \u0627\u0644\u0639\u0627\u0645 \u0631\u0641\u0639 \u0627\u0644\u062c\u0627\u0647\u0632\u064a\u0629 \u0648\u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0627\u0644\u0643\u0627\u0645\u0644 \u0641\u064a \u0627\u0633\u062a\u0627\u062f \u062c\u0627\u0628\u0631 \u0627\u0644\u0623\u062d\u0645\u062f \u0627\u0644\u062f\u0648\u0644\u064a\u060c \u0648\u0630\u0644\u0643 \u062a\u0632\u0627\u0645\u0646\u0627\u064b \u0645\u0639 \u0627\u0633\u062a\u0636\u0627\u0641\u0629 \u062f\u0648\u0644\u0629 \u0627\u0644\u0643\u0648\u064a\u062a \u0644\u0645\u0646\u0627\u0641\u0633\u0627\u062a \u0628\u0637\u0648\u0644\u0629 \u0643\u0623\u0633 \u0627\u0644\u0633\u0648\u0628\u0631 \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u060c \u0628\u0645\u0627 \u064a\u0636\u0645\u0646 \u062a\u0648\u0641\u064a\u0631 \u0623\u0639\u0644\u0649 \u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0627\u0644\u0623\u0645\u0646 \u0648\u0627\u0644\u0633\u0644\u0627\u0645\u0629 \u0644\u0644\u062c\u0645\u0627\u0647\u064a\u0631 \u0648\u0627\u0644\u0648\u0641\u0648\u062f \u0627\u0644\u0645\u0634\u0627\u0631\u0643\u0629. \u0648\u0623\u0643\u062f\u062a \u0627\u0644\u0642\u0648\u0629 \u0628\u0623\u0646 \u062a\u0645 \u0648\u0636\u0639 \u062e\u0637\u0629 \u0645\u0646 \u062e\u0644\u0627\u0644 \u062a\u0648\u0632\u064a\u0639 \u0661\u0660 \u0646\u0642\u0627\u0637 \u0623\u0645\u0646\u064a\u0629 \u0648\u0628\u0645\u0634\u0627\u0631\u0643\u0629 \u0661\u0662\u0664 \u0636\u0627\u0628\u0637 \u0648\u0636\u0627\u0628\u0637 \u0635\u0641 \u0648\u0627\u0644\u0643\u0634\u0641 \u0627\u0644\u0641\u0646\u064a \u0639\u0644\u0649 \u0623\u0646\u0638\u0645\u0629 \u0627\u0644\u0625\u0637\u0641\u0627\u0621 \u0627\u0644\u062b\u0627\u0628\u062a\u0629\u060c \u0648\u0627\u0644\u0645\u0643\u0627\u0641\u062d\u0629\u060c \u0648\u0627\u0644\u0625\u0646\u0630\u0627\u0631\u060c \u0648\u0627\u0644\u062a\u0647\u0648\u064a\u0629. \u0648\u0641\u064a \u0627\u0644\u062e\u062a\u0627\u0645\u060c \u062f\u0639\u062a \u0642\u0648\u0629 \u0627\u0644\u0625\u0637\u0641\u0627\u0621 \u0627\u0644\u0639\u0627\u0645 \u0627\u0644\u062c\u0645\u0627\u0647\u064a\u0631 \u0627\u0644\u0631\u064a\u0627\u0636\u064a\u0629 \u0625\u0644\u0649 \u0636\u0631\u0648\u0631\u0629 \u0627\u0644\u0627\u0644\u062a\u0632\u0627\u0645 \u0628\u062a\u0639\u0644\u064a\u0645\u0627\u062a \u0648\u0625\u0631\u0634\u0627\u062f\u0627\u062a \u0627\u0644\u0623\u0645\u0646 \u0648\u0627\u0644\u0633\u0644\u0627\u0645\u0629\u060c \u0648\u0627\u0644\u062a\u0639\u0627\u0648\u0646 \u0645\u0639 \u0627\u0644\u0645\u0646\u0638\u0645\u064a\u0646 \u0648\u0627\u0644\u062c\u0647\u0627\u062a \u0627\u0644\u0645\u0639\u0646\u064a\u0629\u060c \u0645\u0634\u062f\u062f\u0629\u064b \u0639\u0644\u0649 \u0623\u0646 \u0641\u0631\u0642 \u0627\u0644\u0625\u0637\u0641\u0627\u0621 \u0639\u0644\u0649 \u0623\u062a\u0645 \u0627\u0644\u0627\u0633\u062a\u0639\u062f\u0627\u062f \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0627\u0644\u0641\u0648\u0631\u064a \u0645\u0639 \u0623\u064a \u0628\u0644\u0627\u063a \u0639\u0644\u0649 \u0645\u062f\u0627\u0631 \u0627\u0644\u0633\u0627\u0639\u0629 \u0644\u0636\u0645\u0627\u0646 \u0633\u0644",
+      "source": "Kuwait Fire Force (RSS.app)",
+      "source_url": "https://x.com/kff_kw/status/2134723911082561712",
+      "published": "2026-12-20T18:53:00+00:00",
+      "type": "incident",
+      "status": "confirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 100,
+      "is_government": true,
+      "tier": "official",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.trtworld.com/article/bfc62d95d1f9",
+      "title": "T\u00fcrkiye dismisses claims of strike on Somali forces as 'baseless'",
+      "source": "TRT World",
+      "source_url": "https://www.trtworld.com/article/bfc62d95d1f9",
+      "published": "2026-12-20T18:47:52+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 70,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.mehrnews.com/news/250251/Two-more-tankers-explode-in-Strait-of-Hormuz",
+      "title": "Two more tankers explode in Strait of Hormuz",
+      "source": "Mehr News EN",
+      "source_url": "https://en.mehrnews.com/news/250251/Two-more-tankers-explode-in-Strait-of-Hormuz",
+      "published": "2026-12-20T18:45:35+00:00",
+      "type": "ground",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 26.5,
+        "lng": 56.5,
+        "geo_source": "region:strait of hormuz",
+        "geo_approximate": true
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797785898",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "published": "2026-12-20T18:37:44+00:00",
+      "type": "raid",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 90,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.dailysabah.com/politics/diplomacy/turkiye-expands-diplomatic-network-to-267-missions-fidan",
+      "title": "T\u00fcrkiye expands diplomatic network to 267 missions: Fidan",
+      "source": "Daily Sabah",
+      "source_url": "https://www.dailysabah.com/politics/diplomacy/turkiye-expands-diplomatic-network-to-267-missions-fidan",
+      "published": "2026-12-20T18:27:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797790866",
+      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "published": "2026-12-20T18:25:29+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.7683,
+        "lng": 35.2137,
+        "geo_source": "city_lookup:jerusalem",
+        "geo_approximate": false
+      },
+      "credibility": 90,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.mehrnews.com/news/250250/Two-tankers-explode-off-Iraqi-Basra-shores",
+      "title": "Two tankers explode off Iraqi Basra's shores",
+      "source": "Mehr News EN",
+      "source_url": "https://en.mehrnews.com/news/250250/Two-tankers-explode-off-Iraqi-Basra-shores",
+      "published": "2026-12-20T18:17:12+00:00",
+      "type": "ground",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 30.5156,
+        "lng": 47.7804,
+        "geo_source": "city_lookup:basra",
+        "geo_approximate": false
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o#0",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T17:57:08+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "geo_source": "city_lookup:beirut",
+        "geo_approximate": false
+      },
+      "credibility": 95,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.trtworld.com/article/f32e46966bd5",
+      "title": "Pakistan condemns deadly attack on its nationals in Iran",
+      "source": "TRT World",
+      "source_url": "https://www.trtworld.com/article/f32e46966bd5",
+      "published": "2026-12-20T17:52:43+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 70,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.tehrantimes.com/news/533351/131-Iranian-films-to-participate-in-10th-International-Folklore",
+      "title": "131 Iranian films to participate in 10th International Folklore Film Festival in India",
+      "source": "Tehran Times",
+      "source_url": "https://www.tehrantimes.com/news/533351/131-Iranian-films-to-participate-in-10th-International-Folklore",
+      "published": "2026-12-20T17:51:23+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 55,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.tehrantimes.com/news/533343/Sarvestan-ceremony-honors-veteran-Iranian-artists",
+      "title": "\u2018Sarvestan\u2019 ceremony honors veteran Iranian artists",
+      "source": "Tehran Times",
+      "source_url": "https://www.tehrantimes.com/news/533343/Sarvestan-ceremony-honors-veteran-Iranian-artists",
+      "published": "2026-12-20T17:50:47+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 55,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.irna.ir/news/86355492/Two-more-oil-tankers-hit-mines-west-of-Strait-of-Hormuz-IRGC",
+      "title": "Two more oil tankers hit mines west of Strait of Hormuz: IRGC Navy",
+      "source": "IRNA (Iran)",
+      "source_url": "https://en.irna.ir/news/86355492/Two-more-oil-tankers-hit-mines-west-of-Strait-of-Hormuz-IRGC",
+      "published": "2026-12-20T17:49:13+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 26.5,
+        "lng": 56.5,
+        "geo_source": "region:strait of hormuz",
+        "geo_approximate": true
+      },
+      "credibility": 60,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5354936",
+      "title": "Iran Authorities Arrest 26 Ahead of Protest Anniversary",
+      "source": "Asharq Al-Awsat EN",
+      "source_url": "https://english.aawsat.com/node/5354936",
+      "published": "2026-12-20T17:44:39+00:00",
+      "type": "raid",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.tehrantimes.com/news/533373/Iran-war-defeat-deepens-Trump-s-discredit-Iranian-official-says",
+      "title": "Iran war defeat deepens Trump\u2019s discredit, Iranian official says",
+      "source": "Tehran Times",
+      "source_url": "https://www.tehrantimes.com/news/533373/Iran-war-defeat-deepens-Trump-s-discredit-Iranian-official-says",
+      "published": "2026-12-20T17:44:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 55,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.tehrantimes.com/news/533372/Pezeshkian-Iran-to-pursue-alternative-oil-export-routes",
+      "title": "Pezeshkian: Iran to pursue alternative oil export routes",
+      "source": "Tehran Times",
+      "source_url": "https://www.tehrantimes.com/news/533372/Pezeshkian-Iran-to-pursue-alternative-oil-export-routes",
+      "published": "2026-12-20T17:42:04+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 55,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5354934",
+      "title": "Israeli Drone Strikes Kill Three in Gaza",
+      "source": "Asharq Al-Awsat EN",
+      "source_url": "https://english.aawsat.com/node/5354934",
+      "published": "2026-12-20T17:39:30+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "geo_source": "city_lookup:gaza",
+        "geo_approximate": false
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.tehrantimes.com/news/533370/Kevin-Barrett-Iran-is-reshaping-regional-balance-of-power",
+      "title": "Kevin Barrett: Iran is reshaping regional balance of power",
+      "source": "Tehran Times",
+      "source_url": "https://www.tehrantimes.com/news/533370/Kevin-Barrett-Iran-is-reshaping-regional-balance-of-power",
+      "published": "2026-12-20T17:38:57+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 55,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5354933",
+      "title": "Drone Hits Oil Tanker off Iraq",
+      "source": "Asharq Al-Awsat EN",
+      "source_url": "https://english.aawsat.com/node/5354933",
+      "published": "2026-12-20T17:36:35+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793,
+        "geo_source": "country_center:iraq",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.tehrantimes.com/news/533369/Iran-has-replenished-nearly-all-weapons-used-in-US-Israeli-war",
+      "title": "Iran has replenished nearly all weapons used in US-Israeli war, top general says",
+      "source": "Tehran Times",
+      "source_url": "https://www.tehrantimes.com/news/533369/Iran-has-replenished-nearly-all-weapons-used-in-US-Israeli-war",
+      "published": "2026-12-20T17:33:28+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 55,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/iran-examines-assassination-claims-after-car-explosion-near-tehran/",
+      "title": "Iran examines assassination claims after car explosion near Tehran",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/iran-examines-assassination-claims-after-car-explosion-near-tehran/",
+      "published": "2026-12-20T17:32:54+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389,
+        "geo_source": "city_lookup:tehran",
+        "geo_approximate": false
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5354931",
+      "title": "Lebanese Presidency Slams Qassem\u2019s \u2018Treason Rhetoric\u2019: Insisting on State-Building Does Not Serve Israel",
+      "source": "Asharq Al-Awsat EN",
+      "source_url": "https://english.aawsat.com/node/5354931",
+      "published": "2026-12-20T17:29:57+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.tehrantimes.com/news/533367/Implications-of-transatlantic-developments-for-Iran",
+      "title": "Implications of transatlantic developments for Iran",
+      "source": "Tehran Times",
+      "source_url": "https://www.tehrantimes.com/news/533367/Implications-of-transatlantic-developments-for-Iran",
+      "published": "2026-12-20T17:29:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 55,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.irna.ir/news/86355470/Iran-capable-of-targeting-US-interests-beyond-West-Asia-Army",
+      "title": "Iran capable of targeting US interests beyond West Asia: Army spokesman",
+      "source": "IRNA (Iran)",
+      "source_url": "https://en.irna.ir/news/86355470/Iran-capable-of-targeting-US-interests-beyond-West-Asia-Army",
+      "published": "2026-12-20T17:22:41+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 60,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.trtworld.com/article/bcb38c334b8a",
+      "title": "Lebanon arrests shooter who opened fire on Hezbollah supporters at Beirut rally",
+      "source": "TRT World",
+      "source_url": "https://www.trtworld.com/article/bcb38c334b8a",
+      "published": "2026-12-20T17:12:54+00:00",
+      "type": "raid",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "geo_source": "city_lookup:beirut",
+        "geo_approximate": false
+      },
+      "credibility": 70,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "927a41a476f1ea86cf5e288f955b4ee0",
+      "title": "\u062a\u0635\u0627\u0648\u06cc\u0631\u06cc \u0627\u0632 \u0627\u0646\u0641\u062c\u0627\u0631 \u06f2 \u0646\u0641\u062a\u06a9\u0634 \u0645\u062a\u062e\u0644\u0641 \u062f\u0631 \u063a\u0631\u0628 \u062a\u0646\u06af\u0647 \u0647\u0631\u0645\u0632 \u0648 \u0634\u0645\u0627\u0644 \u062c\u0632\u06cc\u0631\u0647 \u063a\u0646\u0645",
+      "source": "Fars News (RSS.app)",
+      "source_url": "https://x.com/FarsNews_Agency/status/2134698322707292315",
+      "published": "2026-12-20T17:11:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "dd428f686f78ab0ca4df2b31782acaf3",
+      "title": "\ud83d\udd34 \u0627\u0646\u0641\u062c\u0627\u0631 \u06f2 \u0646\u0641\u062a\u06a9\u0634 \u0645\u062a\u062e\u0644\u0641 \u062f\u0631 \u063a\u0631\u0628 \u062a\u0646\u06af\u0647 \u0647\u0631\u0645\u0632",
+      "source": "Fars News (RSS.app)",
+      "source_url": "https://x.com/FarsNews_Agency/status/2134693284739977666",
+      "published": "2026-12-20T16:51:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "2e1f5fbd-7392-47a6-bcff-17fbee7ba603",
+      "title": "Watch: Passenger loses SR250,000 at Dubai airport: What happened next?",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/uae/government/watch-passenger-loses-sr250000-at-dubai-airport-what-happened-next-1.500790690",
+      "published": "2026-12-20T16:43:42+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708,
+        "geo_source": "city_lookup:dubai",
+        "geo_approximate": false
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.mehrnews.com/news/250249/Iranians-won-bronze-at-the-Club-World-Championship",
+      "title": "Iranians won bronze at the Club World Championship",
+      "source": "Mehr News EN",
+      "source_url": "https://en.mehrnews.com/news/250249/Iranians-won-bronze-at-the-Club-World-Championship",
+      "published": "2026-12-20T16:41:49+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "8d85243f-3203-4955-9fff-a7accd79ef51",
+      "title": "Gaza infant deaths from cold rise to four this winter",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/world/mena/gaza-infant-deaths-from-cold-rise-to-four-this-winter-1.500790693",
+      "published": "2026-12-20T16:40:15+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "geo_source": "city_lookup:gaza",
+        "geo_approximate": false
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/",
+      "title": "Why have the Houthis turned their weapons towards Saudi power plants?",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/business/energy/2026/12/20/why-have-the-houthis-turned-their-weapons-towards-saudi-power-plants/",
+      "published": "2026-12-20T16:34:27+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5354916",
+      "title": "Baby Dies of Cold in Gaza, Fourth Since November",
+      "source": "Asharq Al-Awsat EN",
+      "source_url": "https://english.aawsat.com/node/5354916",
+      "published": "2026-12-20T16:33:41+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "geo_source": "city_lookup:gaza",
+        "geo_approximate": false
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
+      "title": "French FM urges Israel to withdraw troops from Lebanon, slams settlement expansion",
+      "source": "Al-Monitor",
+      "source_url": "https://www.al-monitor.com/originals/2026/12/french-fm-urges-israel-withdraw-troops-lebanon-slams-settlement-expansion",
+      "published": "2026-12-20T16:30:22+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.mehrnews.com/news/250248/Hundreds-of-thousands-of-Hezbollah-supporters-rally-in-Beirut",
+      "title": "Hundreds of thousands of Hezbollah supporters rally in Beirut",
+      "source": "Mehr News EN",
+      "source_url": "https://en.mehrnews.com/news/250248/Hundreds-of-thousands-of-Hezbollah-supporters-rally-in-Beirut",
+      "published": "2026-12-20T16:29:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "geo_source": "city_lookup:beirut",
+        "geo_approximate": false
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro#0",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-20T16:23:27+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "geo_source": "city_lookup:beirut",
+        "geo_approximate": false
+      },
+      "credibility": 95,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5354909",
+      "title": "French FM Urges Israel to Withdraw Troops from Lebanon, Slams Settlement Expansion",
+      "source": "Asharq Al-Awsat EN",
+      "source_url": "https://english.aawsat.com/node/5354909",
+      "published": "2026-12-20T16:22:39+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5354908",
+      "title": "Nepalese FM Visits UN Peacekeeper Base in Syria After Deadly Israeli Strike",
+      "source": "Asharq Al-Awsat EN",
+      "source_url": "https://english.aawsat.com/node/5354908",
+      "published": "2026-12-20T16:19:08+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "1-1912484",
+      "title": "\u0644\u0628\u0646\u0627\u0646.. \u062a\u0635\u0639\u064a\u062f \u062d\u0632\u0628 \u0627\u0644\u0644\u0647 \u0648\u0627\u0633\u062a\u0646\u0641\u0627\u0631 \u0627\u0644\u062c\u064a\u0634 \u0648\u062a\u062d\u0630\u064a\u0631\u0627\u062a \u0627\u0644\u0631\u0626\u0627\u0633\u0629",
+      "source": "Sky News Arabia",
+      "source_url": "https://www.skynewsarabia.com/middle-east/1912484-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%88%D8%A7%D8%B3%D8%AA%D9%86%D9%81%D8%A7%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%88%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9",
+      "published": "2026-12-20T16:10:34+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.trtworld.com/article/87e8bb711435",
+      "title": "France slams illegal Israeli settler terrorism, unrelenting expansion in occupied West Bank",
+      "source": "TRT World",
+      "source_url": "https://www.trtworld.com/article/87e8bb711435",
+      "published": "2026-12-20T16:09:17+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 70,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "d8aed42c-8a4e-419d-8e51-ecdab25482b7",
+      "title": "Dubai's Global Village suspends drone show scheduled for December 20",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/uae/dubai/dubais-global-village-suspends-drone-show-scheduled-for-december-20-1.500790672",
+      "published": "2026-12-20T16:08:06+00:00",
+      "type": "drone",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708,
+        "geo_source": "city_lookup:dubai",
+        "geo_approximate": false
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5354896",
+      "title": "Houthis Carry Out Retaliatory Executions in Mount Sabr Villages",
+      "source": "Asharq Al-Awsat EN",
+      "source_url": "https://english.aawsat.com/node/5354896",
+      "published": "2026-12-20T16:03:53+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
       "id": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "title": "Israel security minister accuses Netanyahu of \u2018inciting hatred\u2019 against police amid anti-government protests \u2013 latest updates",
+      "title": "Israel security minister accuses Netanyahu of \u2018inciting hatred\u2019 against police amid anti-government protests \u2013 as it happened",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-      "published": "2026-12-20T14:07:35+00:00",
+      "published": "2026-12-20T15:52:00+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -21,6 +1246,281 @@
       "credibility": 90,
       "is_government": false,
       "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+      "title": "Two killed in gunfire on Hezbollah supporters after mass Beirut rally",
+      "source": "The National UAE",
+      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/",
+      "published": "2026-12-20T15:43:13+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "geo_source": "city_lookup:beirut",
+        "geo_approximate": false
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "f0fdddc8-fc89-11f1-9d43-837a1ac08dfe",
+      "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+      "source": "France 24 EN",
+      "source_url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+      "published": "2026-12-20T15:37:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "geo_source": "city_lookup:beirut",
+        "geo_approximate": false
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 1,
+        "military": 0,
+        "civilian": 1
+      }
+    },
+    {
+      "id": "https://en.mehrnews.com/news/250247/Weapons-expended-in-US-Israeli-war-replenished-top-general",
+      "title": "Weapons expended in US-Israeli war replenished: top general",
+      "source": "Mehr News EN",
+      "source_url": "https://en.mehrnews.com/news/250247/Weapons-expended-in-US-Israeli-war-replenished-top-general",
+      "published": "2026-12-20T15:17:10+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "tag:www.naharnet.com,2005:Story/324573",
+      "title": "French FM urges withdrawal of Israeli forces from Lebanon",
+      "source": "Naharnet",
+      "source_url": "https://www.naharnet.com/stories/en/324573-french-fm-urges-withdrawal-of-israeli-forces-from-lebanon",
+      "published": "2026-12-20T15:13:35+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 75,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.trtworld.com/article/95daef7aa1c3",
+      "title": "Another Palestinian baby freezes to death in Gaza amid Israeli blockade",
+      "source": "TRT World",
+      "source_url": "https://www.trtworld.com/article/95daef7aa1c3",
+      "published": "2026-12-20T15:01:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "geo_source": "city_lookup:gaza",
+        "geo_approximate": false
+      },
+      "credibility": 70,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.al-monitor.com/originals/2026/12/iraqi-kurdish-authorities-strike-international-borders-deal-after-tensions",
+      "title": "Iraqi, Kurdish authorities strike international borders deal after tensions",
+      "source": "Al-Monitor",
+      "source_url": "https://www.al-monitor.com/originals/2026/12/iraqi-kurdish-authorities-strike-international-borders-deal-after-tensions",
+      "published": "2026-12-20T14:46:27+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iraq",
+        "city": null,
+        "lat": 33.2232,
+        "lng": 43.6793,
+        "geo_source": "country_center:iraq",
+        "geo_approximate": true
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.irna.ir/news/86355325/Hezbollah-chief-thanks-Iran-for-its-support-for-Lebanon-s-resistance",
+      "title": "Hezbollah chief thanks Iran for its support for Lebanon\u2019s resistance",
+      "source": "IRNA (Iran)",
+      "source_url": "https://en.irna.ir/news/86355325/Hezbollah-chief-thanks-Iran-for-its-support-for-Lebanon-s-resistance",
+      "published": "2026-12-20T14:41:34+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 60,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "published": "2026-12-20T14:31:02+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 90,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "tag:www.naharnet.com,2005:Story/324572",
+      "title": "Gunfire and clashes in Beirut as Hezbollah supporters leave downtown rally",
+      "source": "Naharnet",
+      "source_url": "https://www.naharnet.com/stories/en/324572-gunfire-and-clashes-in-beirut-as-hezbollah-supporters-leave-downtown-rally",
+      "published": "2026-12-20T14:25:17+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "geo_source": "city_lookup:beirut",
+        "geo_approximate": false
+      },
+      "credibility": 75,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.irna.ir/news/86355316/Two-killed-in-vehicle-explosion-west-of-Tehran",
+      "title": "Two killed in vehicle explosion west of Tehran",
+      "source": "IRNA (Iran)",
+      "source_url": "https://en.irna.ir/news/86355316/Two-killed-in-vehicle-explosion-west-of-Tehran",
+      "published": "2026-12-20T14:20:50+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389,
+        "geo_source": "city_lookup:tehran",
+        "geo_approximate": false
+      },
+      "credibility": 60,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.trtworld.com/article/fd5066d82e56",
+      "title": "Iran probes assassination link in deadly Tehran blast",
+      "source": "TRT World",
+      "source_url": "https://www.trtworld.com/article/fd5066d82e56",
+      "published": "2026-12-20T14:08:22+00:00",
+      "type": "explosion",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 35.6892,
+        "lng": 51.389,
+        "geo_source": "city_lookup:tehran",
+        "geo_approximate": false
+      },
+      "credibility": 70,
+      "is_government": false,
+      "tier": "state_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -42,31 +1542,6 @@
         "lng": 35.5018,
         "geo_source": "city_lookup:beirut",
         "geo_approximate": false
-      },
-      "credibility": 80,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "5354864",
-      "title": "\u0645\u0644\u0627\u062d\u0642\u0629 \u00ab\u0645\u062a\u0641\u062c\u0631\u0627\u062a \u062d\u0632\u0628 \u0627\u0644\u0644\u0647\u00bb \u062a\u0636\u0639 \u00ab\u062d\u0635\u0631\u064a\u0629 \u0627\u0644\u0633\u0644\u0627\u062d\u00bb \u0623\u0645\u0627\u0645 \u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u062a\u0646\u0641\u064a\u0630 \u0627\u0644\u0642\u0636\u0627\u0626\u064a",
-      "source": "Asharq Al-Awsat AR",
-      "source_url": "https://aawsat.com/node/5354864",
-      "published": "2026-12-20T13:50:44+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
       },
       "credibility": 80,
       "is_government": false,
@@ -179,7 +1654,7 @@
     },
     {
       "id": "https://www.thenationalnews.com/news/mena/2026/12/20/baghdad-and-erbil-agree-iraqi-army-deployment-on-international-borders/",
-      "title": "Baghdad and Erbil agree Iraqi army deployment on international borders",
+      "title": "Baghdad and Erbil agree to Iraqi army deployment on international borders",
       "source": "The National UAE",
       "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/baghdad-and-erbil-agree-iraqi-army-deployment-on-international-borders/",
       "published": "2026-12-20T13:35:50+00:00",
@@ -196,31 +1671,6 @@
       "credibility": 85,
       "is_government": false,
       "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.tehrantimes.com/news/533350/Spectrum-The-UAE-s-Secret-War-900-Strikes-Zero-Secrets-Left",
-      "title": "Spectrum: The UAE\u2019s \u2018Secret\u2019 War: 900 Strikes, Zero Secrets Left",
-      "source": "Tehran Times",
-      "source_url": "https://www.tehrantimes.com/news/533350/Spectrum-The-UAE-s-Secret-War-900-Strikes-Zero-Secrets-Left",
-      "published": "2026-12-20T13:23:24+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478,
-        "geo_source": "country_center:uae",
-        "geo_approximate": true
-      },
-      "credibility": 55,
-      "is_government": false,
-      "tier": "state_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -328,60 +1778,10 @@
       }
     },
     {
-      "id": "2a7a7ba0-e57a-4dc1-8225-25e8b0be049e",
-      "title": "Sharjah Police step up security for New Year 2027 celebrations",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/uae/sharjah/sharjah-police-step-up-security-for-new-year-2027-celebrations-1.500790507",
-      "published": "2026-12-20T12:50:38+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.3463,
-        "lng": 55.4209,
-        "geo_source": "city_lookup:sharjah",
-        "geo_approximate": false
-      },
-      "credibility": 80,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797761533",
-      "title": "Eisenkot\u2019s Gaza strategy mixes Trump diplomacy with renewed war threats",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
-      "published": "2026-12-20T12:46:41+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668,
-        "geo_source": "city_lookup:gaza",
-        "geo_approximate": false
-      },
-      "credibility": 90,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.al-monitor.com/originals/2026/12/hezbollah-stages-largest-anti-government-rally-yet-beirut",
-      "title": "Hezbollah stages largest anti-government rally yet in Beirut",
+      "id": "https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
       "source": "Al-Monitor",
-      "source_url": "https://www.al-monitor.com/originals/2026/12/hezbollah-stages-largest-anti-government-rally-yet-beirut",
+      "source_url": "https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
       "published": "2026-12-20T12:46:30+00:00",
       "type": "incident",
       "status": "unconfirmed",
@@ -396,31 +1796,6 @@
       "credibility": 85,
       "is_government": false,
       "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://en.irna.ir/news/86355147/Iran-s-response-to-threats-will-be-strong-decisive-and-victorious",
-      "title": "Iran\u2019s response to threats will be strong, decisive and victorious: IRGC commander",
-      "source": "IRNA (Iran)",
-      "source_url": "https://en.irna.ir/news/86355147/Iran-s-response-to-threats-will-be-strong-decisive-and-victorious",
-      "published": "2026-12-20T12:44:46+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 60,
-      "is_government": false,
-      "tier": "state_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -445,206 +1820,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://en.mehrnews.com/news/250245/Hezbollah-chief-thanks-Iran-Leader-for-support-to-Lebanon",
-      "title": "Hezbollah chief thanks Iran, Leader for support to Lebanon",
-      "source": "Mehr News EN",
-      "source_url": "https://en.mehrnews.com/news/250245/Hezbollah-chief-thanks-Iran-Leader-for-support-to-Lebanon",
-      "published": "2026-12-20T12:25:42+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 65,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://alroya.om/post/400393/\u0627\u0646\u0641\u062c\u0627\u0631-\u0633\u064a\u0627\u0631\u062a\u064a\u0646-\u063a\u0631\u0628\u064a-\u0637\u0647\u0631\u0627\u0646-\u0648\u0633\u0642\u0648\u0637-\u0636\u062d\u0627\u064a\u0627",
-      "title": "\u0627\u0646\u0641\u062c\u0627\u0631 \u0633\u064a\u0627\u0631\u062a\u064a\u0646 \u063a\u0631\u0628\u064a \u0637\u0647\u0631\u0627\u0646 \u0648\u0633\u0642\u0648\u0637 \u0636\u062d\u0627\u064a\u0627",
-      "source": "Oman Al Roya AR",
-      "source_url": "https://alroya.om/post/400393/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%B3%D9%8A%D8%A7%D8%B1%D8%AA%D9%8A%D9%86-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%88%D8%B3%D9%82%D9%88%D8%B7-%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7",
-      "published": "2026-12-20T12:21:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 70,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://en.mehrnews.com/news/250244/Vulnerability-of-US-Israel-revealed-in-attacking-Iran",
-      "title": "Vulnerability of U\u064f\u064fS, Israel revealed in attacking Iran",
-      "source": "Mehr News EN",
-      "source_url": "https://en.mehrnews.com/news/250244/Vulnerability-of-US-Israel-revealed-in-attacking-Iran",
-      "published": "2026-12-20T12:19:35+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 65,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797759130",
-      "title": "How severe is Iran\u2019s energy crisis as winter sets in?",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-      "published": "2026-12-20T12:08:06+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 90,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.tehrantimes.com/news/533342/Capacity-of-Iran-s-renewable-power-plants-to-be-doubled-by-next",
-      "title": "Capacity of Iran\u2019s renewable power plants to be doubled by next year",
-      "source": "Tehran Times",
-      "source_url": "https://www.tehrantimes.com/news/533342/Capacity-of-Iran-s-renewable-power-plants-to-be-doubled-by-next",
-      "published": "2026-12-20T11:54:01+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 55,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.dailysabah.com/business/transportation/turkiye-invests-351b-in-aviation-since-2003-eyes-further-expansion",
-      "title": "T\u00fcrkiye invests $35.1B in aviation since 2003, eyes further expansion",
-      "source": "Daily Sabah",
-      "source_url": "https://www.dailysabah.com/business/transportation/turkiye-invests-351b-in-aviation-since-2003-eyes-further-expansion",
-      "published": "2026-12-20T11:52:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 65,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.tehrantimes.com/news/533341/Iran-Pakistan-move-to-remove-border-barriers-link-Chabahar",
-      "title": "Iran, Pakistan move to remove border barriers, link Chabahar, Karachi ports",
-      "source": "Tehran Times",
-      "source_url": "https://www.tehrantimes.com/news/533341/Iran-Pakistan-move-to-remove-border-barriers-link-Chabahar",
-      "published": "2026-12-20T11:50:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 55,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.tehrantimes.com/news/533340/Iran-s-parliament-confirms-Hamid-Bovard-as-oil-minister",
-      "title": "Iran\u2019s parliament confirms Hamid Bovard as oil minister",
-      "source": "Tehran Times",
-      "source_url": "https://www.tehrantimes.com/news/533340/Iran-s-parliament-confirms-Hamid-Bovard-as-oil-minister",
-      "published": "2026-12-20T11:45:06+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 55,
-      "is_government": false,
       "tier": "state_media",
       "casualties": {
         "total": 0,
@@ -703,81 +1878,6 @@
       }
     },
     {
-      "id": "https://en.irna.ir/news/86355133/Pezeshkian-Iran-will-pursue-other-oil-export-routes-if-maritime",
-      "title": "Pezeshkian: Iran will pursue other oil export routes if maritime shipments blocked",
-      "source": "IRNA (Iran)",
-      "source_url": "https://en.irna.ir/news/86355133/Pezeshkian-Iran-will-pursue-other-oil-export-routes-if-maritime",
-      "published": "2026-12-20T11:33:40+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 60,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.com/?t=1797761184",
-      "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-      "published": "2026-12-20T11:22:57+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623,
-        "geo_source": "country_center:lebanon",
-        "geo_approximate": true
-      },
-      "credibility": 90,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "795b273a6a5bab0faedce3525ba50c27",
-      "title": "\u0627\u0631\u062a\u0641\u0627\u0639 \u0639\u062f\u062f \u0636\u062d\u0627\u064a\u0627 \u0627\u0644\u0639\u062f\u0648\u0627\u0646 \u0627\u0644\u0625\u0633\u0631\u0627\u0626\u064a\u0644\u064a \u0639\u0644\u0649 \u0642\u0637\u0627\u0639 #\u063a\u0632\u0629 \u0625\u0644\u0649 74944 \u0634\u0647\u064a\u062f\u0627 \u0648176651 \u0645\u0635\u0627\u0628\u0627 #\u0642\u0646\u0627 #\u0641\u0644\u0633\u0637\u064a\u0646",
-      "source": "Qatar News Agency (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhKw8RmkbFv",
-      "published": "2026-12-20T11:10:51+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 95,
-      "is_government": true,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.trtworld.com/article/e863b501f58f",
       "title": "T\u00fcrkiye unveils world\u2019s first hybrid-propulsion missile system",
       "source": "TRT World",
@@ -794,31 +1894,6 @@
         "geo_approximate": true
       },
       "credibility": 70,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://en.irna.ir/news/86355112/Iran-seeks-fairer-global-order-through-active-BRICS-participation",
-      "title": "Iran seeks fairer global order through active BRICS participation: Deputy foreign minister",
-      "source": "IRNA (Iran)",
-      "source_url": "https://en.irna.ir/news/86355112/Iran-seeks-fairer-global-order-through-active-BRICS-participation",
-      "published": "2026-12-20T10:56:53+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 60,
       "is_government": false,
       "tier": "state_media",
       "casualties": {
@@ -853,56 +1928,6 @@
       }
     },
     {
-      "id": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/20/romeo-and-juliet-review-emirati-production-brings-a-gulf-twist-to-shakespeares-classic/",
-      "title": "Romeo and Juliet review: Emirati production brings a Gulf twist to Shakespeare's classic",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/arts-culture/music-stage/2026/12/20/romeo-and-juliet-review-emirati-production-brings-a-gulf-twist-to-shakespeares-classic/",
-      "published": "2026-12-20T10:39:45+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "030f1bd6-fc52-11f1-829d-7f18868ae200",
-      "title": "Hezbollah supporters set for show of force in major Beirut rally",
-      "source": "France 24 EN",
-      "source_url": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
-      "published": "2026-12-20T10:35:48+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018,
-        "geo_source": "city_lookup:beirut",
-        "geo_approximate": false
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
       "title": "At major Beirut rally, Hezbollah chief says protest movement has 'no limits'",
       "source": "Al-Monitor",
@@ -928,31 +1953,6 @@
       }
     },
     {
-      "id": "https://www.tehrantimes.com/news/533336/Iran-Kenya-agree-to-set-up-joint-committee-to-boost-ties-in",
-      "title": "Iran, Kenya agree to set up joint committee to boost ties in ICT",
-      "source": "Tehran Times",
-      "source_url": "https://www.tehrantimes.com/news/533336/Iran-Kenya-agree-to-set-up-joint-committee-to-boost-ties-in",
-      "published": "2026-12-20T10:24:46+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 55,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "f08e86daf4095d7aecbd6f39c4eea145",
       "title": "His Highness the Amir receives His Highness the Crown Prince, His Highness the Prime Minister, First Deputy Prime Minister & Minister of Interior, Minister of Defense & Minister of Foreign Affairs.  #KUNA #Kuwait",
       "source": "KUNA Kuwait (RSS.app)",
@@ -970,31 +1970,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://en.irna.ir/photo/86355066/Iran-s-winter-visitors-Migrant-birds-bring-life-to-natural-habitats",
-      "title": "Iran\u2019s winter visitors: Migrant birds bring life to natural habitats",
-      "source": "IRNA (Iran)",
-      "source_url": "https://en.irna.ir/photo/86355066/Iran-s-winter-visitors-Migrant-birds-bring-life-to-natural-habitats",
-      "published": "2026-12-20T10:03:33+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 60,
-      "is_government": false,
       "tier": "state_media",
       "casualties": {
         "total": 0,
@@ -1053,131 +2028,6 @@
       }
     },
     {
-      "id": "https://en.irna.ir/news/86355067/Three-weeks-of-Lebanese-protests-Hezbollah-chief-set-to-speak",
-      "title": "Three weeks of Lebanese protests; Hezbollah chief set to speak Sunday",
-      "source": "IRNA (Iran)",
-      "source_url": "https://en.irna.ir/news/86355067/Three-weeks-of-Lebanese-protests-Hezbollah-chief-set-to-speak",
-      "published": "2026-12-20T09:58:49+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 60,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://en.mehrnews.com/news/250241/At-least-11-Palestinians-killed-in-Israeli-attacks-on-Gaza",
-      "title": "At least 11 Palestinians killed in Israeli attacks on Gaza",
-      "source": "Mehr News EN",
-      "source_url": "https://en.mehrnews.com/news/250241/At-least-11-Palestinians-killed-in-Israeli-attacks-on-Gaza",
-      "published": "2026-12-20T09:55:26+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668,
-        "geo_source": "city_lookup:gaza",
-        "geo_approximate": false
-      },
-      "credibility": 65,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/20/turn-this-page-iraq-to-start-process-of-returning-jurf-al-sakhars-displaced/",
-      "title": "'Turn this page': Iraq to start process of returning Jurf Al Sakhar's displaced",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/20/turn-this-page-iraq-to-start-process-of-returning-jurf-al-sakhars-displaced/",
-      "published": "2026-12-20T09:42:31+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793,
-        "geo_source": "country_center:iraq",
-        "geo_approximate": true
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://en.irna.ir/photo/86355039/In-photos-Autumn-paints-Iran-s-Hyrcanian-forests-in-golden-hues",
-      "title": "In photos: Autumn paints Iran\u2019s Hyrcanian forests in golden hues",
-      "source": "IRNA (Iran)",
-      "source_url": "https://en.irna.ir/photo/86355039/In-photos-Autumn-paints-Iran-s-Hyrcanian-forests-in-golden-hues",
-      "published": "2026-12-20T09:33:42+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 60,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/12/20/dubai-reaches-2030-clean-energy-target-four-years-early/",
-      "title": "Dubai reaches 2030 clean energy target four years early",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/20/dubai-reaches-2030-clean-energy-target-four-years-early/",
-      "published": "2026-12-20T09:32:32+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.2048,
-        "lng": 55.2708,
-        "geo_source": "city_lookup:dubai",
-        "geo_approximate": false
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
       "title": "Israel PM vows no 'surrender' after violent anti-government protests",
       "source": "Al-Monitor",
@@ -1196,31 +2046,6 @@
       "credibility": 85,
       "is_government": false,
       "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.trtworld.com/article/e70e7a98557c",
-      "title": "Illegal Israeli settlers carry out 14 attacks across occupied West Bank in 24 hours",
-      "source": "TRT World",
-      "source_url": "https://www.trtworld.com/article/e70e7a98557c",
-      "published": "2026-12-20T09:28:24+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516,
-        "geo_source": "country_center:israel",
-        "geo_approximate": true
-      },
-      "credibility": 70,
-      "is_government": false,
-      "tier": "state_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1253,31 +2078,6 @@
       }
     },
     {
-      "id": "https://en.irna.ir/news/86354959/Iran-war-defeat-historic-veto-override-mark-Trump-s-growing",
-      "title": "Iran war defeat, historic veto override mark Trump\u2019s growing disgrace: Iranian official",
-      "source": "IRNA (Iran)",
-      "source_url": "https://en.irna.ir/news/86354959/Iran-war-defeat-historic-veto-override-mark-Trump-s-growing",
-      "published": "2026-12-20T09:20:25+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 60,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "tag:www.naharnet.com,2005:Story/324568",
       "title": "Rubio hopes for 'permanent peace' between Lebanon and Israel",
       "source": "Naharnet",
@@ -1296,56 +2096,6 @@
       "credibility": 75,
       "is_government": false,
       "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://alroya.om/post/400390/\u062a\u0635\u0639\u064a\u062f-\u0639\u0633\u0643\u0631\u064a-\u0641\u064a-\u0627\u0644\u064a\u0645\u0646-\u0627\u0644\u062a\u062d\u0627\u0644\u0641-\u064a\u0633\u062a\u0647\u062f\u0641-\u0645\u064a\u0646\u0627\u0621-\u0631\u0623\u0633-\u0639\u064a\u0633\u0649-\u0648\u0627\u0644\u062d\u0648\u062b\u064a\u0648\u0646-\u064a\u0647\u062f\u062f\u0648\u0646-\u0645\u0648\u0627\u0646\u0626-\u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629",
-      "title": "\u062a\u0635\u0639\u064a\u062f \u0639\u0633\u0643\u0631\u064a \u0641\u064a \u0627\u0644\u064a\u0645\u0646.. \u0627\u0644\u062a\u062d\u0627\u0644\u0641 \u064a\u0633\u062a\u0647\u062f\u0641 \u0645\u064a\u0646\u0627\u0621 \u0631\u0623\u0633 \u0639\u064a\u0633\u0649 \u0648\u0627\u0644\u062d\u0648\u062b\u064a\u0648\u0646 \u064a\u0647\u062f\u062f\u0648\u0646 \u0645\u0648\u0627\u0646\u0626 \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629",
-      "source": "Oman Al Roya AR",
-      "source_url": "https://alroya.om/post/400390/%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%B1%D8%A3%D8%B3-%D8%B9%D9%8A%D8%B3%D9%89-%D9%88%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D9%87%D8%AF%D8%AF%D9%88%D9%86-%D9%85%D9%88%D8%A7%D9%86%D8%A6-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
-      "published": "2026-12-20T09:14:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 70,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://en.mehrnews.com/news/250240/Iran-s-proposals-submitted-for-bolstering-coop-with-BRICS",
-      "title": "Iran\u2019s proposals submitted for bolstering coop. with BRICS",
-      "source": "Mehr News EN",
-      "source_url": "https://en.mehrnews.com/news/250240/Iran-s-proposals-submitted-for-bolstering-coop-with-BRICS",
-      "published": "2026-12-20T09:10:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 65,
-      "is_government": false,
-      "tier": "state_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -1403,81 +2153,6 @@
       }
     },
     {
-      "id": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
-      "source": "The Guardian",
-      "source_url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
-      "published": "2026-12-20T08:58:49+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516,
-        "geo_source": "country_center:israel",
-        "geo_approximate": true
-      },
-      "credibility": 90,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.trtworld.com/article/e3d92f2db67d",
-      "title": "Israeli attacks on Gaza kill three more Palestinians in latest violation of ceasefire deal",
-      "source": "TRT World",
-      "source_url": "https://www.trtworld.com/article/e3d92f2db67d",
-      "published": "2026-12-20T08:20:34+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668,
-        "geo_source": "city_lookup:gaza",
-        "geo_approximate": false
-      },
-      "credibility": 70,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://en.mehrnews.com/news/250239/Ghalibaf-says-oil-production-exports-must-continue",
-      "title": "Ghalibaf says oil production, exports must continue",
-      "source": "Mehr News EN",
-      "source_url": "https://en.mehrnews.com/news/250239/Ghalibaf-says-oil-production-exports-must-continue",
-      "published": "2026-12-20T08:16:34+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 65,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "ac7676a21c66e59820858fed090f15e9",
       "title": ". Saeed Mohammed Al Tayer, MD & CEO of Dubai Electricity and Water Authority (DEWA), has announced that clean energy now...",
       "source": "WAM News (RSS.app)",
@@ -1495,31 +2170,6 @@
       },
       "credibility": 95,
       "is_government": true,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://en.mehrnews.com/news/250237/Iran-s-oil-min-nominee-Bovard-receives-vote-of-confidence",
-      "title": "Iran's parliament approves 'Hamid Bovard' as new oil minister",
-      "source": "Mehr News EN",
-      "source_url": "https://en.mehrnews.com/news/250237/Iran-s-oil-min-nominee-Bovard-receives-vote-of-confidence",
-      "published": "2026-12-20T07:53:47+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 65,
-      "is_government": false,
       "tier": "state_media",
       "casualties": {
         "total": 0,
@@ -1553,31 +2203,6 @@
       }
     },
     {
-      "id": "https://www.trtworld.com/article/0c3005d2527a",
-      "title": "Jordan executes nine over terrorism offences, including deadly church attack",
-      "source": "TRT World",
-      "source_url": "https://www.trtworld.com/article/0c3005d2527a",
-      "published": "2026-12-20T07:17:46+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Jordan",
-        "city": null,
-        "lat": 30.5852,
-        "lng": 36.2384,
-        "geo_source": "country_center:jordan",
-        "geo_approximate": true
-      },
-      "credibility": 70,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://yalibnan.com/?p=186847",
       "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
       "source": "Ya Libnan",
@@ -1603,10 +2228,35 @@
       }
     },
     {
+      "id": "85c8d071-fcf0-4091-9906-8a09f02d84cd",
+      "title": "1 killed, several injured after Hezbollah rally in Beirut, security officials say",
+      "source": "Khaleej Times",
+      "source_url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-20-2026",
+      "published": "2026-12-20T03:33:31+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "geo_source": "city_lookup:beirut",
+        "geo_approximate": false
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 1,
+        "military": 0,
+        "civilian": 1
+      }
+    },
+    {
       "id": "3b501b5e-81bc-46dd-ab3e-c086ec0fa4f2",
-      "title": "Middle East war: Saudi Arabia vows \u2018firm response\u2019 after Houthi attacks; Israeli strikes kill 11 in Gaza",
+      "title": "Middle East war: Saudi Arabia issues warning after Jeddah gas facility attack; Israeli attacks on Gaza continue",
       "source": "Gulf News",
-      "source_url": "https://gulfnews.com/uae/middle-east-war-houthis-threaten-saudi-ports-israeli-strikes-kill-8-in-gaza-1.500790113",
+      "source_url": "https://gulfnews.com/uae/middle-east-war-saudi-arabia-issues-warning-after-jeddah-gas-facility-attack-israeli-attacks-on-gaza-continue-1.500790113",
       "published": "2026-12-20T02:22:49+00:00",
       "type": "incident",
       "status": "unconfirmed",
@@ -1928,31 +2578,6 @@
       }
     },
     {
-      "id": "320c179d7d0fdd3f3d4b1bd9df479bb4",
-      "title": "\u0627\u0646\u0641\u062c\u0627\u0631 \u06f2 \u0646\u0641\u062a\u06a9\u0634 \u0645\u062a\u062e\u0644\u0641 \u062f\u0631 \u0634\u0631\u0642 \u062a\u0646\u06af\u0647 \u0647\u0631\u0645\u0632\u061b \u0634\u0645\u0627\u0631 \u0646\u0641\u062a\u06a9\u0634\u200c\u0647\u0627\u06cc \u062d\u0627\u062f\u062b\u0647\u200c\u062f\u06cc\u062f\u0647 \u0627\u0645\u0631\u0648\u0632 \u0628\u0647 \u06f4 \u0641\u0631\u0648\u0646\u062f \u0631\u0633\u06cc\u062f \u0646\u06cc\u0631\u0648\u06cc \u062f\u0631\u06cc\u0627\u06cc\u06cc \u0633\u067e\u0627\u0647: \u0637\u06cc \u0633\u0627\u0639\u0627\u062a \u06af\u0630\u0634\u062a\u0647 \u06f2 \u0646\u0641\u062a\u06a9\u0634 \u0645\u062a\u062e\u0644\u0641 \u0647\u0646\u06af\u0627\u0645 \u0627\u0646\u062a\u0642\u0627\u0644 \u0646\u0641\u062a \u062e\u0627\u0645 \u0628\u0647 \u0631\u0648\u0634 \u06a9\u0634\u062a\u06cc\u200c\u0628\u0647\u200c\u06a9\u0634\u062a\u06cc \u062f\u0631 \u0634\u0631\u0642 \u062a\u0646\u06af\u0647 \u0647\u0631\u0645\u0632 \u062f\u0686\u0627\u0631 \u0627\u0646\u0641\u062c\u0627\u0631 \u0648 \u0622\u062a\u0634\u200c\u0633\u0648\u0632\u06cc \u0634\u062f\u0646\u062f.",
-      "source": "Fars News (RSS.app)",
-      "source_url": "https://x.com/FarsNews_Agency/status/2134318499078062380",
-      "published": "2026-12-19T16:02:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 65,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
       "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
       "source": "The Guardian",
@@ -1969,31 +2594,6 @@
         "geo_approximate": true
       },
       "credibility": 90,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.al-monitor.com/originals/2026/12/syria-nepal-push-independent-un-probe-israeli-fire-killed-four-peacekeepers",
-      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
-      "source": "Al-Monitor",
-      "source_url": "https://www.al-monitor.com/originals/2026/12/syria-nepal-push-independent-un-probe-israeli-fire-killed-four-peacekeepers",
-      "published": "2026-12-19T13:46:29+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516,
-        "geo_source": "country_center:israel",
-        "geo_approximate": true
-      },
-      "credibility": 85,
       "is_government": false,
       "tier": "independent_media",
       "casualties": {
@@ -2046,31 +2646,6 @@
       "credibility": 80,
       "is_government": false,
       "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "088a67449e10adb7896072ab5955953a",
-      "title": "The United Arab Emirates has condemned in the strongest terms the Houthi group\u2019s targeting of power plant in Jazan regio...",
-      "source": "WAM News (RSS.app)",
-      "source_url": "https://www.instagram.com/p/DhIVMCqNJP5",
-      "published": "2026-12-19T12:29:49+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 95,
-      "is_government": true,
-      "tier": "state_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -2171,106 +2746,6 @@
       "credibility": 100,
       "is_government": true,
       "tier": "official",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "68c70d54ab2c6710f7819b148831ab47",
-      "title": "\u062a\u0646\u0628\u064a\u0647 \u0632\u0627\u0644 \u0627\u0644\u062e\u0637\u0631 \u0639\u0646 \u0645\u0646\u0637\u0642\u0629 \u062c\u0627\u0632\u0627\u0646\u060c \u0644\u0633\u0644\u0627\u0645\u062a\u0643 \u0627\u0644\u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0641\u064a \u0627\u062a\u0628\u0627\u0639 \u062a\u0639\u0644\u064a\u0645\u0627\u062a #\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0645\u062f\u0646\u064a \u0648\u062a\u062c\u0646\u0628 \u0627\u0644\u062a\u062c\u0645\u0647\u0631 \u0648\u0627\u0644\u062a\u0635\u0648\u064a\u0631 \u0646\u0647\u0627\u0626\u064a\u064b\u0627. \u0641\u064a \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0627\u062a\u0635\u0644 \u0628\u0627\u0644\u0631\u0642\u0645 (998). Alert: The danger has passed in Jazan Province. For your safety, continue following #CivilDefense instructions and avoid gathering and filming. In case of emergency, call (998).",
-      "source": "Saudi Civil Defense (RSS.app)",
-      "source_url": "https://x.com/SaudiDCD/status/2134171138196377730",
-      "published": "2026-12-19T06:17:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 100,
-      "is_government": true,
-      "tier": "official",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "tag:www.naharnet.com,2005:Story/324558",
-      "title": "Hezbollah says UN resolution disregards Israel's occupation of south Lebanon",
-      "source": "Naharnet",
-      "source_url": "https://www.naharnet.com/stories/en/324558-hezbollah-says-un-resolution-disregards-israel-s-occupation-of-south-lebanon",
-      "published": "2026-12-18T22:12:36+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516,
-        "geo_source": "country_center:israel",
-        "geo_approximate": true
-      },
-      "credibility": 75,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "tag:www.naharnet.com,2005:Story/324556",
-      "title": "France praises UN resolution on Lebanon peacekeepers",
-      "source": "Naharnet",
-      "source_url": "https://www.naharnet.com/stories/en/324556-france-praises-un-resolution-on-lebanon-peacekeepers",
-      "published": "2026-12-18T21:52:10+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623,
-        "geo_source": "country_center:lebanon",
-        "geo_approximate": true
-      },
-      "credibility": 75,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o#0",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-18T19:57:35+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623,
-        "geo_source": "country_center:lebanon",
-        "geo_approximate": true
-      },
-      "credibility": 95,
-      "is_government": false,
-      "tier": "independent_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -2496,131 +2971,6 @@
       "credibility": 95,
       "is_government": false,
       "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "7f9945102486be016dd75cea99af6aea",
-      "title": "\u0644\u0644\u0633\u0644\u0627\u0645 \u062d\u0635\u0646\u064c \u064a\u062d\u0645\u064a\u0647. \ud83c\udde6\ud83c\uddea \u062e\u0644\u0641 \u0643\u0644 \u064a\u0648\u0645\u064d \u0622\u0645\u0646 \u0646\u0639\u064a\u0634\u0647 \u0641\u064a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a\u060c \u0631\u062c\u0627\u0644\u064c \u0648\u0646\u0633\u0627\u0621\u064c \u0646\u0630\u0631\u0648\u0627 \u0623\u0646\u0641\u0633\u0647\u0645 \u0644\u062d\u0645\u0627\u064a\u0629 \u0627\u0644\u0648\u0637\u0646 \u0648\u0635\u0648\u0646 \u0645\u0643\u062a\u0633\u0628\u0627\u062a\u0647. \u0648\u0641\u064a \u062d\u0635\u0646 \u0627\u0644\u0627\u062a\u062d\u0627\u062f 11\u060c \u062a\u0634\u0627\u0647\u062f\u0648\u0646 \u0639\u0646 \u0642\u0631\u0628 \u0643\u0641\u0627\u0621\u0629 \u0642\u0648\u0627\u062a\u0646\u0627 \u0627\u0644\u0645\u0633\u0644\u062d\u0629 \u0648\u0639\u0632\u064a\u0645\u0629 \u0623\u0628\u0646\u0627\u0626\u0647\u0627. \u0627\u0644\u0639\u0631\u0636 \u0627\u0644\u0639\u0633\u0643\u0631\u064a \u064a\u0648\u0645\u064a 19 \u064820 \u062f\u064a\u0633\u0645\u0628\u0631 \u0641\u064a \u0644\u064a\u0648\u0627\u060c \u0648\u0642\u0631\u064a\u0629 \u062d\u0635\u0646 \u0627\u0644\u0627\u062a\u062d\u0627\u062f \u062a\u0633\u062a\u0642\u0628\u0644\u0643\u0645 \u062d\u062a\u0649 20 \u062f\u064a\u0633\u0645\u0628\u0631. Peace has a fortress. \ud83c\udde6\ud83c\uddea Life in the UAE carries on with confidence because the men and women of our Armed Forces stand ready to defend it. At Union Fortress 11, you will see their skill and discipline up close. Watch the military show in Liwa on 19 and 20 December, and visit Union Fortress Village until 20 December. #\u0648\u0632\u0627\u0631\u0629_\u0627\u0644\u062f\u0641\u0627\u0639 #\u0648\u0632\u0627\u0631\u0629_\u0627\u0644\u062f\u0641\u0627\u0639_\u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a\u064a\u0629 #MOD #UAEMinistryOfDefence #\u062d\u0635\u0646_\u0627\u0644\u0627\u062a\u062d\u0627\u062f11 #UnionFortress11",
-      "source": "UAE MOD (RSS.app)",
-      "source_url": "https://x.com/modgovae/status/2133631941086003429",
-      "published": "2026-12-17T18:34:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 23.4241,
-        "lng": 53.8478,
-        "geo_source": "country_center:uae",
-        "geo_approximate": true
-      },
-      "credibility": 100,
-      "is_government": true,
-      "tier": "official",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "1fbfee3fabb9a21e5d23e4a81a3f042a",
-      "title": "RT by @moiuae: \u0631\u062d\u0645 \u0627\u0644\u0644\u0647 \u0627\u0644\u0625\u0639\u0644\u0627\u0645\u064a \u0648\u0627\u0644\u0623\u062f\u064a\u0628 \u062e\u0644\u064a\u0644 \u0639\u064a\u0644\u0628\u0648\u0646\u064a\u060c \u0627\u0644\u0630\u064a \u0627\u0631\u062a\u0628\u0637 \u0635\u0648\u062a\u0647 \u0628\u0630\u0627\u0643\u0631\u0629 \u0627\u0644\u0648\u0637\u0646\u060c \u0648\u0643\u0627\u0646 \u0623\u0648\u0644 \u0645\u0646 \u0623\u0639\u0644\u0646 \u0642\u064a\u0627\u0645 \u062f\u0648\u0644\u0629 \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0639\u0627\u0645 1971\u060c \u0648\u0648\u0627\u0643\u0628 \u0645\u0633\u064a\u0631\u0629 \u0627\u0644\u0627\u062a\u062d\u0627\u062f \u0648\u0627\u0644\u0628\u0646\u0627\u0621\u060c \u0648\u0623\u0633\u0647\u0645 \u0641\u064a \u0625\u062b\u0631\u0627\u0621 \u0625\u0639\u0644\u0627\u0645\u0646\u0627 \u0627\u0644\u0648\u0637\u0646\u064a \u0648\u062e\u062f\u0645\u0629 \u0627\u0644\u0644\u063a\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629. \u0633\u064a\u0628\u0642\u0649 \u0635\u0648\u062a\u0647 \u062e\u0627\u0644\u062f\u0627\u064b \u0641\u064a \u0630\u0627\u0643\u0631\u0629 \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a\u060c \u0648\u0639\u0637\u0627\u0624\u0647 \u0645\u062d\u0644 \u062a\u0642\u062f\u064a\u0631 \u0648\u0648\u0641\u0627\u0621. \u062e\u0627\u0644\u0635 \u0627\u0644\u0639\u0632\u0627\u0621 \u0648\u0635\u0627\u062f\u0642 \u0627\u0644\u0645\u0648\u0627\u0633\u0627\u0629 \u0644\u0623\u0633\u0631\u062a\u0647 \u0648\u0630\u0648\u064a\u0647 \u0648\u0645\u062d\u0628\u064a\u0647.",
-      "source": "UAE MOI (RSS.app)",
-      "source_url": "https://x.com/SaifBZayed/status/2133598758462234756",
-      "published": "2026-12-17T16:22:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 100,
-      "is_government": true,
-      "tier": "official",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c5gm3327y983o#0",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-17T15:55:52+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Syria",
-        "city": null,
-        "lat": 34.7308,
-        "lng": 36.7094,
-        "geo_source": "fuzzy_match:homs",
-        "geo_approximate": false
-      },
-      "credibility": 95,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "703a52b80adb0f42f24866f52be52a2b",
-      "title": "Defense Minister Avigdor Liberman Appoints Ayelet Shaked as Director General of the Israel Ministry of Defense. Read More:",
-      "source": "Israel MOD (RSS.app)",
-      "source_url": "https://x.com/Israel_MOD/status/2133578974232023285",
-      "published": "2026-12-17T15:04:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516,
-        "geo_source": "country_center:israel",
-        "geo_approximate": true
-      },
-      "credibility": 95,
-      "is_government": true,
-      "tier": "official",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "dc6ae058451210e06b7e0d0aa7453831",
-      "title": "A senior Iranian military commander told MNA that an offensive operation is possible to break the naval blockade, adding that Iran's armed forces are fully prepared to defend the country's territory.",
-      "source": "Mehr News (RSS.app)",
-      "source_url": "https://x.com/MehrnewsCom/status/2133574897326583844",
-      "published": "2026-12-17T14:47:00+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 70,
-      "is_government": false,
-      "tier": "state_media",
       "casualties": {
         "total": 0,
         "military": 0,
