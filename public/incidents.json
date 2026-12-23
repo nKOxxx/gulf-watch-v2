@@ -1,13 +1,63 @@
 {
-  "generated_at": "2026-12-22T21:17:45.935443+00:00",
-  "total_incidents": 116,
+  "generated_at": "2026-12-23T02:00:07.552775+00:00",
+  "total_incidents": 120,
   "incidents": [
     {
-      "id": "https://www.aljazeera.com/?t=1797966661",
-      "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+      "id": "06c2eeea-b811-4d63-b9a5-03dcb0a39c77",
+      "title": "UAE condemns racist statements against Arab citizens of Israel by some Israeli politicians",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/world/mena/uae-condemns-racist-statements-against-arab-citizens-of-israel-by-some-israeli-politicians-1.500793303",
+      "published": "2026-12-23T01:47:26+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://yalibnan.com/?p=186928",
+      "title": "Trump says \u2018no immediate plan\u2019 for new strikes on Iran after meeting Eisenkot",
+      "source": "Ya Libnan",
+      "source_url": "https://yalibnan.com/2026/12/23/trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot/?utm_source=rss&utm_medium=rss&utm_campaign=trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+      "published": "2026-12-23T01:32:31+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797987516",
+      "title": "Eisenkot thanks \u2018best friend of Israel\u2019 Trump",
       "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
-      "published": "2026-12-22T21:09:30+00:00",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+      "published": "2026-12-23T01:20:45+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
@@ -28,22 +78,447 @@
       }
     },
     {
-      "id": "https://www.dailysabah.com/opinion/op-ed/lebanons-sovereignty-cannot-be-built-on-coercion",
-      "title": "Lebanon\u2019s sovereignty cannot be built on coercion",
-      "source": "Daily Sabah",
-      "source_url": "https://www.dailysabah.com/opinion/op-ed/lebanons-sovereignty-cannot-be-built-on-coercion",
-      "published": "2026-12-22T21:05:00+00:00",
+      "id": "8dc8e5fa-d4af-47ca-911c-0c34258c6ab0",
+      "title": "Iranians killed in Iraq were Revolutionary Guards: report",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/world/mena/iranians-killed-in-iraq-were-revolutionary-guards-report-1.500792509",
+      "published": "2026-12-23T01:15:33+00:00",
       "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797980685",
+      "title": "Lebanon\u2019s ex-PM among more than 50 accused of murder over Beirut blast",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+      "published": "2026-12-23T01:08:42+00:00",
+      "type": "explosion",
       "status": "unconfirmed",
       "location": {
         "country": "Lebanon",
         "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623,
-        "geo_source": "country_center:lebanon",
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "geo_source": "city_lookup:beirut",
+        "geo_approximate": false
+      },
+      "credibility": 90,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "title": "Trump says \u2018no immediate plan\u2019 for Iran action after first meeting with Eisenkot",
+      "source": "The Guardian",
+      "source_url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "published": "2026-12-23T00:57:38+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
         "geo_approximate": true
       },
-      "credibility": 65,
+      "credibility": 90,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "575a73a2-fe69-11f1-828b-9be53a658a01",
+      "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+      "source": "France 24 EN",
+      "source_url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+      "published": "2026-12-23T00:39:40+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "4167946",
+      "title": "Yemen'deki Taiz Valili\u011fi: Husiler, K\u0131z\u0131lha\u00e7'a ait ila\u00e7 y\u00fckl\u00fc t\u0131rlar\u0131n kente giri\u015fini engelledi",
+      "source": "Anadolu Agency",
+      "source_url": "https://www.aa.com.tr/tr/dunya/yemendeki-taiz-valiligi-husiler-kizilhaca-ait-ilac-yuklu-tirlarin-kente-girisini-engelledi/4167946",
+      "published": "2026-12-23T00:15:04+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 15.5527,
+        "lng": 48.5164,
+        "geo_source": "country_center:yemen",
+        "geo_approximate": true
+      },
+      "credibility": 75,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://yalibnan.com/?p=186919",
+      "title": "Trump-Eisenkot first meeting live: Iran, Gaza and US military aid at stake",
+      "source": "Ya Libnan",
+      "source_url": "https://yalibnan.com/2026/12/23/trump-eisenkot-first-meeting-live-iran-gaza-and-us-military-aid-at-stake/?utm_source=rss&utm_medium=rss&utm_campaign=trump-eisenkot-first-meeting-live-iran-gaza-and-us-military-aid-at-stake",
+      "published": "2026-12-23T00:14:43+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Palestine",
+        "city": null,
+        "lat": 31.5017,
+        "lng": 34.4668,
+        "geo_source": "city_lookup:gaza",
+        "geo_approximate": false
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797975763",
+      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+      "published": "2026-12-23T00:00:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 90,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "53344dba-d019-424b-9e58-d1802f679eb7",
+      "title": "UN reports progress with Iran on Strait of Hormuz shipping mechanism",
+      "source": "Gulf News",
+      "source_url": "https://gulfnews.com/world/mena/un-reports-progress-with-iran-on-strait-of-hormuz-shipping-mechanism-1.500793266",
+      "published": "2026-12-22T23:45:19+00:00",
+      "type": "naval",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.trtworld.com/article/825619735ab9",
+      "title": "Trump meets Israel's new PM Eisenkot in Florida for first talks",
+      "source": "TRT World",
+      "source_url": "https://www.trtworld.com/article/825619735ab9",
+      "published": "2026-12-22T23:27:36+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 70,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://yalibnan.com/?p=186912",
+      "title": "Assassinated scientist led Iran\u2019s chemical weapons effort, report",
+      "source": "Ya Libnan",
+      "source_url": "https://yalibnan.com/2026/12/23/assassinated-scientist-led-irans-chemical-weapons-effort-report/?utm_source=rss&utm_medium=rss&utm_campaign=assassinated-scientist-led-irans-chemical-weapons-effort-report",
+      "published": "2026-12-22T23:22:41+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.emirates247.com/uae/dubai-private-jet-demand-rises-in-december-with-more-than-2000-flights-expected-at-dubai-south/9103",
+      "title": "Dubai private jet demand rises in December, with more than 2,000 flights expected at Dubai South",
+      "source": "Emirates 24|7",
+      "source_url": "https://www.emirates247.com/uae/dubai-private-jet-demand-rises-in-december-with-more-than-2000-flights-expected-at-dubai-south/9103",
+      "published": "2026-12-22T23:14:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "UAE",
+        "city": null,
+        "lat": 25.2048,
+        "lng": 55.2708,
+        "geo_source": "city_lookup:dubai",
+        "geo_approximate": false
+      },
+      "credibility": 70,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://sana.sy/?p=2672802",
+      "title": "\u0627\u0644\u062a\u062d\u0627\u0644\u0641: \u062a\u062f\u0645\u064a\u0631 \u0635\u0627\u0631\u0648\u062e \u0648\u0637\u0627\u0626\u0631\u0629 \u0645\u0633\u064a\u0651\u0631\u0629 \u0623\u0637\u0644\u0642\u062a\u0647\u0645\u0627 \u0645\u064a\u0644\u064a\u0634\u064a\u0627 \u0627\u0644\u062d\u0648\u062b\u064a \u0628\u0627\u062a\u062c\u0627\u0647 \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629",
+      "source": "SANA (Syria)",
+      "source_url": "https://sana.sy/international/2672802/",
+      "published": "2026-12-22T22:54:24+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 55,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.irna.ir/news/86357169/IRGC-Aggressor-US-will-receive-harsh-response-within-framework",
+      "title": "IRGC: Aggressor US will receive harsh response within framework of right to legitimate defense",
+      "source": "IRNA (Iran)",
+      "source_url": "https://en.irna.ir/news/86357169/IRGC-Aggressor-US-will-receive-harsh-response-within-framework",
+      "published": "2026-12-22T22:48:26+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 60,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "5355827",
+      "title": "\u00ab\u0627\u0644\u062a\u062d\u0627\u0644\u0641\u00bb: \u062a\u062f\u0645\u064a\u0631 \u0635\u0627\u0631\u0648\u062e \u00ab\u0643\u0631\u0648\u0632\u00bb \u0648\u0645\u0633\u064a\u0651\u0631\u0629 \u0623\u0637\u0644\u0642\u0647\u0645\u0627 \u0627\u0644\u062d\u0648\u062b\u064a\u0648\u0646 \u0628\u0627\u062a\u062c\u0627\u0647 \u063a\u0631\u0628 \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629",
+      "source": "Asharq Al-Awsat AR",
+      "source_url": "https://aawsat.com/node/5355827",
+      "published": "2026-12-22T22:37:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 80,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.aljazeera.com/?t=1797955768",
+      "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+      "published": "2026-12-22T22:36:31+00:00",
+      "type": "missile",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Saudi Arabia",
+        "city": null,
+        "lat": 23.8859,
+        "lng": 45.0792,
+        "geo_source": "country_center:saudi arabia",
+        "geo_approximate": true
+      },
+      "credibility": 90,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "source": "BBC Middle East",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-22T22:17:03+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 95,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://sana.sy/?p=2672784",
+      "title": "\u0627\u0644\u0627\u062a\u062d\u0627\u062f \u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a \u064a\u062f\u064a\u0646 \u0627\u0633\u062a\u0645\u0631\u0627\u0631 \u0645\u064a\u0644\u064a\u0634\u064a\u0627 \u0627\u0644\u062d\u0648\u062b\u064a \u062d\u0635\u0627\u0631\u0647\u0627 \u0644\u062a\u0639\u0632 \u0648\u064a\u062d\u0630\u0631 \u0645\u0646 \u0643\u0627\u0631\u062b\u0629 \u0625\u0646\u0633\u0627\u0646\u064a\u0629 \u0628\u0627\u0644\u064a\u0645\u0646",
+      "source": "SANA (Syria)",
+      "source_url": "https://sana.sy/international/2672784/",
+      "published": "2026-12-22T22:00:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": null,
+        "city": null,
+        "lat": 29.0,
+        "lng": 48.0,
+        "geo_source": "gulf_region_center",
+        "geo_approximate": true
+      },
+      "credibility": 55,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.trtworld.com/article/1927870a598e",
+      "title": "Israeli army kills 16-year-old Palestinian boy, seizes his body in Tubas raid",
+      "source": "TRT World",
+      "source_url": "https://www.trtworld.com/article/1927870a598e",
+      "published": "2026-12-22T21:40:10+00:00",
+      "type": "raid",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Israel",
+        "city": null,
+        "lat": 31.0461,
+        "lng": 34.8516,
+        "geo_source": "country_center:israel",
+        "geo_approximate": true
+      },
+      "credibility": 70,
       "is_government": false,
       "tier": "state_media",
       "casualties": {
@@ -78,10 +553,35 @@
       }
     },
     {
-      "id": "https://en.irna.ir/news/86357138/Araghchi-Every-Accusation-by-Israel-Is-an-Admission-of-Its-Own",
-      "title": "Araghchi: Every Accusation by Israel Is an Admission of Its Own Crimes",
+      "id": "https://www.dailysabah.com/opinion/op-ed/lebanons-sovereignty-cannot-be-built-on-coercion",
+      "title": "Lebanon\u2019s sovereignty cannot be built on coercion",
+      "source": "Daily Sabah",
+      "source_url": "https://www.dailysabah.com/opinion/op-ed/lebanons-sovereignty-cannot-be-built-on-coercion",
+      "published": "2026-12-22T21:05:00+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Lebanon",
+        "city": null,
+        "lat": 33.8547,
+        "lng": 35.8623,
+        "geo_source": "country_center:lebanon",
+        "geo_approximate": true
+      },
+      "credibility": 65,
+      "is_government": false,
+      "tier": "state_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://en.irna.ir/news/86357138/Araghchi-Every-accusation-by-Israel-is-an-admission-of-its-own",
+      "title": "Araghchi: Every accusation by Israel is an admission of its own crimes",
       "source": "IRNA (Iran)",
-      "source_url": "https://en.irna.ir/news/86357138/Araghchi-Every-Accusation-by-Israel-Is-an-Admission-of-Its-Own",
+      "source_url": "https://en.irna.ir/news/86357138/Araghchi-Every-accusation-by-Israel-is-an-admission-of-its-own",
       "published": "2026-12-22T20:57:37+00:00",
       "type": "incident",
       "status": "unconfirmed",
@@ -103,24 +603,24 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797968676",
-      "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss",
-      "published": "2026-12-22T20:57:23+00:00",
+      "id": "https://www.dailysabah.com/arts/cinema/hind-rajabs-mother-plea-heard-at-istanbuls-1st-palestine-film-festival",
+      "title": "Hind Rajab's mother plea heard at Istanbul's 1st Palestine film festival",
+      "source": "Daily Sabah",
+      "source_url": "https://www.dailysabah.com/arts/cinema/hind-rajabs-mother-plea-heard-at-istanbuls-1st-palestine-film-festival",
+      "published": "2026-12-22T20:43:00+00:00",
       "type": "incident",
       "status": "unconfirmed",
       "location": {
-        "country": "Iran",
+        "country": null,
         "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
+        "lat": 31.9522,
+        "lng": 35.2332,
+        "geo_source": "country_center:palestine",
         "geo_approximate": true
       },
-      "credibility": 90,
+      "credibility": 65,
       "is_government": false,
-      "tier": "independent_media",
+      "tier": "state_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -178,31 +678,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797964152",
-      "title": "Live: Israel\u2019s Eisenkot to meet Trump, marking first foreign trip as PM",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
-      "published": "2026-12-22T20:01:27+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516,
-        "geo_source": "country_center:israel",
-        "geo_approximate": true
-      },
-      "credibility": 90,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://breakingdefense.com/?p=103121",
       "title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
       "source": "Breaking Defense",
@@ -221,6 +696,106 @@
       "credibility": 85,
       "is_government": false,
       "tier": "specialist",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+      "title": "Trump hosts Eisenkot, says 'no immediate plan' to attack Iran",
+      "source": "Al-Monitor",
+      "source_url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+      "published": "2026-12-22T19:48:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+      "title": "Trump hosts Eisenkot, says 'no immediate plan' to attack Iran",
+      "source": "Al-Monitor",
+      "source_url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+      "published": "2026-12-22T19:48:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+      "title": "Trump hosts Eisenkot, says 'no immediate plan' to attack Iran",
+      "source": "Al-Monitor",
+      "source_url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+      "published": "2026-12-22T19:48:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
+      "casualties": {
+        "total": 0,
+        "military": 0,
+        "civilian": 0
+      }
+    },
+    {
+      "id": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+      "title": "Trump hosts Eisenkot, says 'no immediate plan' to attack Iran",
+      "source": "Al-Monitor",
+      "source_url": "https://www.al-monitor.com/originals/2026/12/trump-hosts-eisenkot-says-no-immediate-plan-attack-iran",
+      "published": "2026-12-22T19:48:05+00:00",
+      "type": "incident",
+      "status": "unconfirmed",
+      "location": {
+        "country": "Iran",
+        "city": null,
+        "lat": 32.4279,
+        "lng": 53.688,
+        "geo_source": "country_center:iran",
+        "geo_approximate": true
+      },
+      "credibility": 85,
+      "is_government": false,
+      "tier": "independent_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -253,56 +828,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797968273",
-      "title": "Jerusalem Daily: French FM visits Gaza crossing",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/jerusalem-daily-french-fm-visits-gaza-crossing?traffic_source=rss",
-      "published": "2026-12-22T19:39:23+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.7683,
-        "lng": 35.2137,
-        "geo_source": "city_lookup:jerusalem",
-        "geo_approximate": false
-      },
-      "credibility": 90,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "ddb00076-a808-485d-b2e1-96f1ebd16e61",
-      "title": "Qatar LNG carrier Al Shamal hit by unidentified object in Arabian Gulf",
-      "source": "Gulf News",
-      "source_url": "https://gulfnews.com/world/gulf/qatar/qatar-lng-carrier-al-shamal-hit-by-unidentified-object-in-arabian-gulf-1.500793197",
-      "published": "2026-12-22T19:37:33+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Qatar",
-        "city": null,
-        "lat": 25.3548,
-        "lng": 51.1839,
-        "geo_source": "country_center:qatar",
-        "geo_approximate": true
-      },
-      "credibility": 80,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://www.trtworld.com/article/2a45a525fa24",
       "title": "Eisenkot arrives in Florida for first meeting with Trump as Israeli PM",
       "source": "TRT World",
@@ -328,31 +853,6 @@
       }
     },
     {
-      "id": "https://www.aljazeera.com/?t=1797967604",
-      "title": "Israeli student says he\u2019d rather be a Nazi than an Arab in school debate",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
-      "published": "2026-12-22T19:30:41+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 31.0461,
-        "lng": 34.8516,
-        "geo_source": "country_center:israel",
-        "geo_approximate": true
-      },
-      "credibility": 90,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "5355760",
       "title": "Israel Kills Islamic Jihad, Hamas Commanders",
       "source": "Asharq Al-Awsat EN",
@@ -366,31 +866,6 @@
         "lat": 31.0461,
         "lng": 34.8516,
         "geo_source": "country_center:israel",
-        "geo_approximate": true
-      },
-      "credibility": 80,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "1-1912983",
-      "title": "\u0645\u0631\u0641\u0623 \u0628\u064a\u0631\u0648\u062a.. \u0628\u0631\u0644\u0645\u0627\u0646\u064a\u0629 \u0644\u0628\u0646\u0627\u0646\u064a\u0629 \u062a\u062b\u064a\u0631 \u062a\u0633\u0627\u0624\u0644\u0627\u062a \u0628\u0634\u0623\u0646 \u062f\u0648\u0631 \u062d\u0632\u0628 \u0627\u0644\u0644\u0647",
-      "source": "Sky News Arabia",
-      "source_url": "https://www.skynewsarabia.com/middle-east/1912983-%D9%85%D8%B1%D9%81%D8%A3-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%AA%D8%B3%D8%A7%D8%A4%D9%84%D8%A7%D8%AA-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AF%D9%88%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
-      "published": "2026-12-22T19:05:28+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
         "geo_approximate": true
       },
       "credibility": 80,
@@ -554,7 +1029,7 @@
     },
     {
       "id": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-      "title": "Fifth child dies of hypothermia in Gaza as UN says new Israeli government still blocking aid",
+      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
       "published": "2026-12-22T18:01:51+00:00",
@@ -569,31 +1044,6 @@
         "geo_approximate": false
       },
       "credibility": 90,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.aljazeera.net/?t=1797967070",
-      "title": "\u0645\u0633\u064a\u0651\u0631\u0629 \u0625\u0633\u0631\u0627\u0626\u064a\u0644\u064a\u0629 \u062a\u0633\u062a\u0647\u062f\u0641 \u0645\u0631\u0643\u0628\u0629 \u0641\u064a \u0634\u0627\u0631\u0639 \u0627\u0644\u062c\u0644\u0627\u0621 \u0628\u063a\u0632\u0629",
-      "source": "Al Jazeera Arabic",
-      "source_url": "https://www.aljazeera.net/video/2026/12/22/%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%85%d8%b1%d9%83%d8%a8%d8%a9-%d9%81%d9%8a-%d8%b4%d8%a7%d8%b1%d8%b9?traffic_source=rss",
-      "published": "2026-12-22T17:45:59+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": null,
-        "city": null,
-        "lat": 29.0,
-        "lng": 48.0,
-        "geo_source": "gulf_region_center",
-        "geo_approximate": true
-      },
-      "credibility": 85,
       "is_government": false,
       "tier": "independent_media",
       "casualties": {
@@ -728,31 +1178,6 @@
       }
     },
     {
-      "id": "https://www.trtworld.com/article/92a902898644",
-      "title": "Oman, Pakistan push diplomacy to ease Iran tensions, restore Hormuz shipping",
-      "source": "TRT World",
-      "source_url": "https://www.trtworld.com/article/92a902898644",
-      "published": "2026-12-22T17:06:40+00:00",
-      "type": "naval",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Oman",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 70,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://en.mehrnews.com/news/250300/Yemen-launches-attack-on-Saudi-Arabia-s-Jizan-port",
       "title": "Yemen launches attack on Saudi Arabia\u2019s Jizan port",
       "source": "Mehr News EN",
@@ -771,31 +1196,6 @@
       "credibility": 65,
       "is_government": false,
       "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/mena/2026/12/22/five-killed-in-gaza-as-israel-warns-it-will-not-let-hamas-buy-time/",
-      "title": "Five killed in Gaza as Israel warns it will not let Hamas 'buy time'",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/mena/2026/12/22/five-killed-in-gaza-as-israel-warns-it-will-not-let-hamas-buy-time/",
-      "published": "2026-12-22T16:49:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668,
-        "geo_source": "city_lookup:gaza",
-        "geo_approximate": false
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -878,10 +1278,10 @@
       }
     },
     {
-      "id": "https://www.al-monitor.com/originals/2026/12/new-israel-pm-us-befriend-trump-talk-iran",
-      "title": "New Israel PM in US to befriend Trump, talk Iran",
+      "id": "https://www.al-monitor.com/originals/2026/12/trump-says-no-iran-plans-after-meeting-new-israel-pm",
+      "title": "Trump says no Iran plans after meeting new Israel PM",
       "source": "Al-Monitor",
-      "source_url": "https://www.al-monitor.com/originals/2026/12/new-israel-pm-us-befriend-trump-talk-iran",
+      "source_url": "https://www.al-monitor.com/originals/2026/12/trump-says-no-iran-plans-after-meeting-new-israel-pm",
       "published": "2026-12-22T16:30:26+00:00",
       "type": "incident",
       "status": "unconfirmed",
@@ -1003,31 +1403,6 @@
       }
     },
     {
-      "id": "e45d1450-fe21-11f1-8356-7b4dcc56b0bf",
-      "title": "Knesset to probe claims of Iran strike",
-      "source": "France 24 EN",
-      "source_url": "https://www.france24.com/en/knesset-to-probe-claims-of-iran-strike",
-      "published": "2026-12-22T16:10:32+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iran",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "50c18d6b-6f6e-452f-b69e-b9a20dddf785",
       "title": "Watch: University students rescue abandoned cats tied to tree in Sharjah's Madam desert",
       "source": "Khaleej Times",
@@ -1044,56 +1419,6 @@
         "geo_approximate": false
       },
       "credibility": 80,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.thenationalnews.com/news/uae/2026/12/22/eleven-indian-nationals-killed-in-sharjah-bus-and-lorry-accident/",
-      "title": "Eleven Indians killed in Sharjah bus and lorry crash, Indian government says",
-      "source": "The National UAE",
-      "source_url": "https://www.thenationalnews.com/news/uae/2026/12/22/eleven-indian-nationals-killed-in-sharjah-bus-and-lorry-accident/",
-      "published": "2026-12-22T15:49:09+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "UAE",
-        "city": null,
-        "lat": 25.3463,
-        "lng": 55.4209,
-        "geo_source": "city_lookup:sharjah",
-        "geo_approximate": false
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.emirates247.com/world/gulf-cooperation-council-condemns-hostile-iranian-attack-on-kuwait-reiterates-its-steadfast-solidarity/9095",
-      "title": "Gulf Cooperation Council condemns hostile Iranian attack on Kuwait, reiterates its steadfast solidarity",
-      "source": "Emirates 24|7",
-      "source_url": "https://www.emirates247.com/world/gulf-cooperation-council-condemns-hostile-iranian-attack-on-kuwait-reiterates-its-steadfast-solidarity/9095",
-      "published": "2026-12-22T15:49:00+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 70,
       "is_government": false,
       "tier": "independent_media",
       "casualties": {
@@ -1228,106 +1553,6 @@
       }
     },
     {
-      "id": "https://www.al-monitor.com/originals/2026/12/macron-meets-lebanons-president-unifil-exit-looms-what-know",
-      "title": "Macron meets Lebanon\u2019s president as UNIFIL exit looms: What to know",
-      "source": "Al-Monitor",
-      "source_url": "https://www.al-monitor.com/originals/2026/12/macron-meets-lebanons-president-unifil-exit-looms-what-know",
-      "published": "2026-12-22T15:25:38+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623,
-        "geo_source": "country_center:lebanon",
-        "geo_approximate": true
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.al-monitor.com/originals/2026/12/macron-meets-lebanons-president-unifil-exit-looms-what-know",
-      "title": "Macron meets Lebanon\u2019s president as UNIFIL exit looms: What to know",
-      "source": "Al-Monitor",
-      "source_url": "https://www.al-monitor.com/originals/2026/12/macron-meets-lebanons-president-unifil-exit-looms-what-know",
-      "published": "2026-12-22T15:25:38+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623,
-        "geo_source": "country_center:lebanon",
-        "geo_approximate": true
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.al-monitor.com/originals/2026/12/macron-meets-lebanons-president-unifil-exit-looms-what-know",
-      "title": "Macron meets Lebanon\u2019s president as UNIFIL exit looms: What to know",
-      "source": "Al-Monitor",
-      "source_url": "https://www.al-monitor.com/originals/2026/12/macron-meets-lebanons-president-unifil-exit-looms-what-know",
-      "published": "2026-12-22T15:25:38+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8547,
-        "lng": 35.8623,
-        "geo_source": "country_center:lebanon",
-        "geo_approximate": true
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.trtworld.com/article/10cf6f5969bf",
-      "title": "Iraq will not allow its territory to be used for attacks on neighbours: PM",
-      "source": "TRT World",
-      "source_url": "https://www.trtworld.com/article/10cf6f5969bf",
-      "published": "2026-12-22T15:19:14+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Iraq",
-        "city": null,
-        "lat": 33.2232,
-        "lng": 43.6793,
-        "geo_source": "country_center:iraq",
-        "geo_approximate": true
-      },
-      "credibility": 70,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://timesofoman.com/180708",
       "title": "Royal Army of Oman marks conclusion of 'Volcano-5' military exercise",
       "source": "Times of Oman",
@@ -1403,56 +1628,6 @@
       }
     },
     {
-      "id": "https://www.trtworld.com/article/ac57d549c632",
-      "title": "UN raises Palestine aid appeal to $4.6B as Gaza faces 'catastrophic conditions'",
-      "source": "TRT World",
-      "source_url": "https://www.trtworld.com/article/ac57d549c632",
-      "published": "2026-12-22T14:47:30+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668,
-        "geo_source": "city_lookup:gaza",
-        "geo_approximate": false
-      },
-      "credibility": 70,
-      "is_government": false,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.al-monitor.com/originals/2026/12/un-raises-gaza-appeal-citing-immense-needs-and-costly-restrictions",
-      "title": "UN raises Gaza appeal, citing immense needs and costly restrictions",
-      "source": "Al-Monitor",
-      "source_url": "https://www.al-monitor.com/originals/2026/12/un-raises-gaza-appeal-citing-immense-needs-and-costly-restrictions",
-      "published": "2026-12-22T14:46:30+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Palestine",
-        "city": null,
-        "lat": 31.5017,
-        "lng": 34.4668,
-        "geo_source": "city_lookup:gaza",
-        "geo_approximate": false
-      },
-      "credibility": 85,
-      "is_government": false,
-      "tier": "independent_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
       "id": "https://en.mehrnews.com/news/250298/Four-oil-violating-tankers-explode-in-Strait-of-Hormuz",
       "title": "Four oil violating tankers explode in Strait of Hormuz",
       "source": "Mehr News EN",
@@ -1521,56 +1696,6 @@
       "credibility": 95,
       "is_government": true,
       "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "74c8984edb9e8dc6d0b3c116b92a3096",
-      "title": "King of #Jordan Abdullah II bin Al-Hussein & Crown Prince Al-Hussein bin Abdullah II depart #Kuwait following a fraternal visit. His Highness the Crown Prince & His Highness the Prime Minister bid farewell to the King at the airport.  #KUNA",
-      "source": "KUNA Kuwait (RSS.app)",
-      "source_url": "https://x.com/kuna_en/status/2135379408596734158",
-      "published": "2026-12-22T14:18:00+00:00",
-      "type": "incident",
-      "status": "confirmed",
-      "location": {
-        "country": "Kuwait",
-        "city": null,
-        "lat": 29.3117,
-        "lng": 47.4818,
-        "geo_source": "country_center:kuwait",
-        "geo_approximate": true
-      },
-      "credibility": 95,
-      "is_government": true,
-      "tier": "state_media",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmn003y2p407o#0",
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "source": "BBC Middle East",
-      "source_url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "published": "2026-12-22T14:07:48+00:00",
-      "type": "incident",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Israel",
-        "city": null,
-        "lat": 32.4279,
-        "lng": 53.688,
-        "geo_source": "country_center:iran",
-        "geo_approximate": true
-      },
-      "credibility": 95,
-      "is_government": false,
-      "tier": "independent_media",
       "casualties": {
         "total": 0,
         "military": 0,
@@ -2696,31 +2821,6 @@
       "credibility": 100,
       "is_government": true,
       "tier": "official",
-      "casualties": {
-        "total": 0,
-        "military": 0,
-        "civilian": 0
-      }
-    },
-    {
-      "id": "https://yalibnan.com/?p=186882",
-      "title": "Lebanon arrests ex-army chief, 3 senior officials over 2020 Beirut port blast",
-      "source": "Ya Libnan",
-      "source_url": "https://yalibnan.com/2026/12/21/lebanon-arrests-ex-army-chief-3-senior-officials-over-2020-beirut-port-blast/?utm_source=rss&utm_medium=rss&utm_campaign=lebanon-arrests-ex-army-chief-3-senior-officials-over-2020-beirut-port-blast",
-      "published": "2026-12-21T11:54:38+00:00",
-      "type": "explosion",
-      "status": "unconfirmed",
-      "location": {
-        "country": "Lebanon",
-        "city": null,
-        "lat": 33.8938,
-        "lng": 35.5018,
-        "geo_source": "city_lookup:beirut",
-        "geo_approximate": false
-      },
-      "credibility": 80,
-      "is_government": false,
-      "tier": "independent_media",
       "casualties": {
         "total": 0,
         "military": 0,
